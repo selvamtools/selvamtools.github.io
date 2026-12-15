@@ -5,345 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selvam Tools | Authorised INGCO Dealers</title>
     <link rel="icon" type="image/jpeg" href="images/ilogo1.png">
-    <style>
-        /* --- COLOR PALETTE (INGCO-Inspired Industrial Theme) --- */
-        :root {
-            --primary-yellow: #FDB813; /* INGCO signature amber/yellow */
-            --dark-charcoal: #606060;
-            --medium-gray: #333333;
-            --light-gray: #F4F5F7;
-            --text-dark: #222222;
-            --text-muted: #555555;
-            --white: #FFFFFF;
-            --whatsapp-green: #25D366;
-        }
-
-        /* --- RESET & BASE STYLES --- */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        }
-
-        body {
-            color: var(--text-dark);
-            line-height: 1.6;
-            background-color: var(--white);
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-
-        /* --- HEADER & NAVIGATION --- */
-        header {
-            background-color: var(--dark-charcoal);
-            color: var(--white);
-            padding: 15px 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            border-bottom: 4px solid var(--primary-yellow);
-        }
-
-        .nav-wrapper {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .brand-logos {
-            display: flex;
-            align-items: center;
-            gap: 100px;
-        }
-
-        .logo-placeholder {
-            background-color: var(--medium-gray);
-            border: 2px dashed var(--primary-yellow);
-            color: var(--primary-yellow);
-            padding: 8px 14px;
-            font-size: 0.85rem;
-            font-weight: bold;
-            border-radius: 4px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .brand-title {
-            font-size: 1.5rem;
-            font-weight: 800;
-            letter-spacing: 0.5px;
-        }
-
-        .brand-title span {
-            color: var(--primary-yellow);
-        }
-
-        .header-cta {
-            background-color: var(--primary-yellow);
-            color: var(--dark-charcoal);
-            padding: 10px 18px;
-            border-radius: 5px;
-            font-weight: 700;
-            font-size: 0.95rem;
-            transition: opacity 0.2s;
-        }
-
-        .header-cta:hover {
-            opacity: 0.9;
-        }
-
-        /* --- HERO SECTION --- */
-        .hero {
-            background: linear-gradient(rgba(26, 26, 26, 0.88), rgba(26, 26, 26, 0.92)),
-                        url('https://placehold.co/1200x600/222222/FDB813?text=Replace+With+Shop+or+Tools+Banner') center/cover no-repeat;
-            color: var(--white);
-            padding: 80px 0;
-            text-align: center;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: var(--primary-yellow);
-            color: var(--dark-charcoal);
-            font-weight: 800;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            padding: 6px 14px;
-            border-radius: 50px;
-            margin-bottom: 20px;
-            letter-spacing: 1px;
-        }
-
-        .hero h1 {
-            font-size: 2.6rem;
-            margin-bottom: 15px;
-            line-height: 1.2;
-        }
-
-        .hero p {
-            font-size: 1.15rem;
-            color: #DDDDDD;
-            max-width: 680px;
-            margin: 0 auto 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 14px 28px;
-            border-radius: 6px;
-            font-weight: 700;
-            font-size: 1rem;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            transition: transform 0.15s ease;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-        }
-
-        .btn-primary {
-            background-color: var(--primary-yellow);
-            color: var(--dark-charcoal);
-        }
-
-        .btn-whatsapp {
-            background-color: var(--whatsapp-green);
-            color: var(--white);
-        }
-
-        /* --- AUTHORISED DEALER BANNER --- */
-        .dealer-strip {
-            background-color: var(--light-gray);
-            padding: 40px 0;
-            border-bottom: 1px solid #E0E0E0;
-        }
-
-        .dealer-card {
-            background: var(--white);
-            border-left: 6px solid var(--primary-yellow);
-            padding: 25px 30px;
-            border-radius: 6px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .dealer-info h2 {
-            font-size: 1.4rem;
-            margin-bottom: 6px;
-        }
-
-        .dealer-info p {
-            color: var(--text-muted);
-            font-size: 0.98rem;
-        }
-
-        /* --- PRODUCTS & SERVICES --- */
-        .section {
-            padding: 70px 0;
-        }
-
-        .section-header {
-            text-align: center;
-            margin-bottom: 45px;
-        }
-
-        .section-header h2 {
-            font-size: 2rem;
-            margin-bottom: 10px;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 25px;
-        }
-
-        .card {
-            background: var(--white);
-            border: 1px solid #EAEAEA;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
-            transition: border-color 0.2s;
-        }
-
-        .card:hover {
-            border-color: var(--primary-yellow);
-        }
-
-        .card img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            background-color: #EEE;
-            display: block;
-        }
-
-        .card-body {
-            padding: 20px;
-        }
-
-        .card-body h3 {
-            font-size: 1.15rem;
-            margin-bottom: 8px;
-        }
-
-        .card-body p {
-            font-size: 0.92rem;
-            color: var(--text-muted);
-        }
-
-        /* --- WHY CHOOSE US --- */
-        .features {
-            background-color: var(--light-gray);
-        }
-
-        .feature-box {
-            background: var(--white);
-            padding: 25px;
-            border-radius: 8px;
-            text-align: center;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-        }
-
-        .feature-icon {
-            font-size: 2rem;
-            margin-bottom: 12px;
-        }
-
-        /* --- CONTACT & LOCATION --- */
-        .contact-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .contact-box {
-            background: var(--dark-charcoal);
-            color: var(--white);
-            padding: 35px;
-            border-radius: 8px;
-        }
-
-        .contact-box h3 {
-            color: var(--primary-yellow);
-            font-size: 1.4rem;
-            margin-bottom: 20px;
-        }
-
-        .contact-item {
-            margin-bottom: 18px;
-        }
-
-        .contact-item strong {
-            display: block;
-            color: #AAAAAA;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-
-        .contact-item span, .contact-item a {
-            font-size: 1.08rem;
-        }
-
-        .map-placeholder {
-            background: var(--light-gray);
-            border: 2px dashed #CCCCCC;
-            border-radius: 8px;
-            min-height: 280px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            padding: 20px;
-            color: var(--text-muted);
-        }
-
-        /* --- FOOTER --- */
-        footer {
-            background-color: #111111;
-            color: #999999;
-            text-align: center;
-            padding: 25px 0;
-            font-size: 0.9rem;
-        }
-
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 2rem; }
-            .nav-wrapper { justify-content: center; text-align: center; }
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/products.css">
 </head>
 <body>
 
@@ -352,14 +15,19 @@
          ========================================================= -->
     <header>
         <div class="container nav-wrapper">
-            <div class="brand-logos">
-                <img src="images/ilogo1.png" alt="Selvam Tools Logo" height="60">
-                <div class="brand-title"><span> INGCO </span>Authorized Dealer</div>
-                <img src="images/stlogo.png" alt="Selvam Tools Logo" height="60">
-            </div>
+            <img class="logo logo-ingco" src="images/ilogo1.png" alt="INGCO Logo">
+            <div class="brand-title"><span>INGCO </span>Authorized Dealer</div>
+            <img class="logo logo-st" src="images/stlogo.png" alt="Selvam Tools Logo">
 
-            <!-- EDIT PHONE NUMBER BELOW -->
-            <a href="tel:+918668029882" class="header-cta">Call: +91 8668029882</a>
+            <!-- EDIT PHONE NUMBER BELOW (call + WhatsApp icons) -->
+            <div class="header-actions">
+                <a href="tel:+918668029882" class="icon-btn icon-call" aria-label="Call Selvam Tools" title="Call">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></svg>
+                </a>
+                <a href="https://wa.me/918668029882?text=Hello%20Selvam%20Tools%2C%20I%20would%20like%20to%20enquire%20about%20INGCO%20products." target="_blank" rel="noopener noreferrer" class="icon-btn icon-whatsapp" aria-label="WhatsApp enquiry" title="WhatsApp">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.59 5.93L0 24l6.37-1.67a11.84 11.84 0 0 0 5.67 1.45h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.39-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.78.99 1.01-3.69-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.9 7.02c0 5.47-4.45 9.93-9.9 9.93zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg>
+                </a>
+            </div>
         </div>
     </header>
 
@@ -375,107 +43,51 @@
             <div class="hero-buttons">
                 <!-- EDIT PHONE & WHATSAPP NUMBERS BELOW -->
                 <a href="tel:+918668029882" class="btn btn-primary">📞 Call Shop Now</a>
-                <a href="https://wa.me/c/918668029882" target="_blank" class="btn btn-whatsapp">💬 WhatsApp Enquiry</a>
+                <a href="https://wa.me/918668029882?text=Hello%20Selvam%20Tools%2C%20I%20would%20like%20to%20enquire%20about%20INGCO%20products." target="_blank" class="btn btn-whatsapp"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.59 5.93L0 24l6.37-1.67a11.84 11.84 0 0 0 5.67 1.45h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.39-8.44zM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.78.99 1.01-3.69-.24-.38a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.85 9.85 0 0 1 2.9 7.02c0 5.47-4.45 9.93-9.9 9.93zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg> WhatsApp Enquiry</a>
             </div>
         </div>
     </section>
 
     <!-- =========================================================
-         AUTHORISED DEALER HIGHLIGHT
+         PRODUCT SHOWCASE (replaces dealer strip, What We Offer, Why Choose)
+         Each banner links to its own category page.
          ========================================================= -->
-    <section class="dealer-strip">
+    <section class="showcase" id="products">
         <div class="container">
-            <div class="dealer-card">
-                <div class="dealer-info">
-                    <h2>Official INGCO Authorised Retail Partner</h2>
-                    <p>100% genuine INGCO products with official brand warranty, bulk contractor pricing, and ready spare parts availability.</p>
+            <div class="showcase-head">
+                <h2>Explore Our Product Range</h2>
+                <p>Premium Quality INGCO Tools for Every Need</p>
+            </div>
+            <div class="banners">
+            <a class="banner" href="cordless-tools.html" aria-label="Cordless Tools - view products">
+                <div class="banner-stage">
+                    <img class="float" src="images/products/cordless-drill-1.webp" alt="INGCO cordless drill" style="left:2%;top:4%;width:46%;--d:6s;--y:-14px;--x:5px;--r:-2deg" loading="lazy">
+                    <img class="float" src="images/products/cordless-drill-2.webp" alt="INGCO cordless drill with battery" style="right:4%;top:10%;width:36%;--d:7.5s;--delay:-2s;--y:-18px;--x:-6px;--r:2deg" loading="lazy">
+                    <img class="float" src="images/products/cordless-light.webp" alt="INGCO cordless work light" style="left:36%;bottom:2%;width:34%;--d:5.5s;--delay:-1s;--y:-10px;--x:8px;--r:-3deg" loading="lazy">
                 </div>
-                <div>
-                    <!-- REPLACE WITH OFFICIAL INGCO DEALER LOGO: <img src="ingco-logo.png" alt="INGCO Authorised Dealer" height="60"> -->
-                    <img src="https://placehold.co/220x70/FDB813/1A1A1A?text=INGCO+AUTHORISED+LOGO" alt="INGCO Logo Dummy" style="border-radius: 4px;">
+                <div class="banner-label"><span class="chev">&rsaquo;</span><span><strong>Cordless Tools</strong><small>Power on the go</small></span></div>
+            </a>
+            <a class="banner is-featured" href="power-tools.html" aria-label="Power Tools - view products">
+                <div class="banner-stage">
+                    <img class="float" src="images/products/power-grinder.webp" alt="INGCO angle grinder" style="left:6%;top:6%;width:84%;--d:6.5s;--y:-12px;--x:6px;--r:-1.5deg" loading="lazy">
+                    <img class="float" src="images/products/power-saw-2.webp" alt="INGCO circular saw" style="right:0;bottom:0;width:42%;--d:7s;--delay:-3s;--y:-16px;--x:-6px;--r:2deg" loading="lazy">
+                    <img class="float" src="images/products/power-saw-1.webp" alt="INGCO compact circular saw" style="left:2%;bottom:6%;width:32%;--d:5s;--delay:-1.5s;--y:-10px;--x:8px;--r:3deg" loading="lazy">
                 </div>
+                <div class="banner-label"><span class="chev">&rsaquo;</span><span><strong>Power Tools</strong><small>Work smarter, not harder</small></span></div>
+            </a>
+            <a class="banner" href="hand-tools.html" aria-label="Hand Tools &amp; Toolkits - view products">
+                <div class="banner-stage">
+                    <img class="float" src="images/products/hand-pliers-1.webp" alt="INGCO combination pliers" style="left:4%;top:2%;width:30%;--d:6s;--y:-14px;--x:4px;--r:-2deg" loading="lazy">
+                    <img class="float" src="images/products/hand-screwdrivers.webp" alt="INGCO screwdrivers" style="left:36%;top:6%;width:30%;--d:7s;--delay:-2s;--y:-16px;--x:6px;--r:1.5deg" loading="lazy">
+                    <img class="float" src="images/products/hand-wrench.webp" alt="INGCO spanner" style="right:3%;top:2%;width:18%;--d:5.5s;--delay:-1s;--y:-12px;--x:-4px;--r:3deg" loading="lazy">
+                    <img class="float" src="images/products/hand-tape.webp" alt="INGCO measuring tape" style="right:8%;bottom:6%;width:34%;--d:6.5s;--delay:-3s;--y:-10px;--x:-8px;--r:-2deg" loading="lazy">
+                </div>
+                <div class="banner-label"><span class="chev">&rsaquo;</span><span><strong>Hand Tools &amp; Toolkits</strong><small>Be prepared always</small></span></div>
+            </a>
             </div>
         </div>
     </section>
 
-    <!-- =========================================================
-         PRODUCT CATEGORIES (Replace placeholder image URLs with yours)
-         ========================================================= -->
-    <section class="section">
-        <div class="container">
-            <div class="section-header">
-                <h2>What We Offer</h2>
-                <p>Complete range of tools for professionals, workshops, contractors, and home users</p>
-            </div>
-
-            <div class="grid">
-                <!-- Category 1 -->
-                <div class="card">
-                    <img src="https://placehold.co/400x260/222222/FDB813?text=Power+Tools+Image" alt="Power Tools">
-                    <div class="card-body">
-                        <h3>Power Tools</h3>
-                        <p>Angle grinders, impact drills, rotary hammers, circular saws, marble cutters, and demolition breakers.</p>
-                    </div>
-                </div>
-
-                <!-- Category 2 -->
-                <div class="card">
-                    <img src="https://placehold.co/400x260/222222/FDB813?text=Cordless+20V+Tools" alt="Cordless Tools">
-                    <div class="card-body">
-                        <h3>20V Cordless Range</h3>
-                        <p>Cordless screwdrivers, impact wrenches, blowers, and lithium-ion battery packs & fast chargers.</p>
-                    </div>
-                </div>
-
-                <!-- Category 3 -->
-                <div class="card">
-                    <img src="https://placehold.co/400x260/222222/FDB813?text=Hand+Tools+%26+Kits" alt="Hand Tools">
-                    <div class="card-body">
-                        <h3>Hand Tools & Measuring</h3>
-                        <p>Spanner sets, pliers, screwdrivers, socket sets, spirit levels, laser distance meters, and toolboxes.</p>
-                    </div>
-                </div>
-
-                <!-- Category 4 -->
-                <div class="card">
-                    <img src="https://placehold.co/400x260/222222/FDB813?text=Genuine+Spare+Parts" alt="Spare Parts & Accessories">
-                    <div class="card-body">
-                        <h3>Spares & Accessories</h3>
-                        <p>Genuine armature coils, carbon brushes, switches, cutting wheels, drill bits, and safety gear.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- =========================================================
-         WHY BUY FROM SELVAM TOOLS
-         ========================================================= -->
-    <section class="section features">
-        <div class="container">
-            <div class="section-header">
-                <h2>Why Choose Selvam Tools?</h2>
-            </div>
-
-            <div class="grid">
-                <div class="feature-box">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>100% Genuine Products</h3>
-                    <p>Direct sourcing ensures authentic INGCO tools with manufacturer warranty support.</p>
-                </div>
-                <div class="feature-box">
-                    <div class="feature-icon">⚙️</div>
-                    <h3>Ready Spare Parts</h3>
-                    <p>We stock essential internal spares like armatures, gears, and carbon brushes so your work never stops.</p>
-                </div>
-                <div class="feature-box">
-                    <div class="feature-icon">🤝</div>
-                    <h3>Fair Retail & Bulk Pricing</h3>
-                    <p>Transparent pricing for individual buyers, workshops, and industrial contractors.</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- =========================================================
          CONTACT & STORE LOCATION (Edit your details here)
@@ -522,16 +134,23 @@
                     </div>
                 </div>
 
-                <!-- GOOGLE MAPS EMBED PLACEHOLDER -->
-                <div class="map-placeholder">
-                        <h3>Selvam Tools – Kattoor Coimbatore</h3>
-                        <p style="margin: 10px 0;">Click for map location</p>
+                <!-- GOOGLE MAP AS CARD BACKGROUND -->
+                <div class="map-card">
+                    <iframe
+                        src="https://www.google.com/maps?q=Selvam+Tools,+158+Rajarathinam+Street,+Ram+Nagar,+Kattoor,+Coimbatore+641009&output=embed"
+                        title="Selvam Tools location on Google Maps"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                    <div class="map-overlay">
+                        <h3>Selvam Tools &ndash; Kattoor Coimbatore</h3>
                         <a href="https://maps.app.goo.gl/DVKGJ1Wa9w7gMMkM6"
                            target="_blank"
                            rel="noopener noreferrer"
                            class="header-cta">
                             Get Directions on Google Maps
                         </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -546,5 +165,6 @@
         </div>
     </footer>
 
+    <script src="js/main.js" defer></script>
 </body>
 </html>
