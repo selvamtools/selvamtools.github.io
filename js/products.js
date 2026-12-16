@@ -7,16 +7,25 @@ window.SELVAM_PRODUCTS = {
   cordless: [
     { name: "Cordless Drill", model: null, img: "images/products/cordless-drill-1.webp", alt: "INGCO cordless drill" },
     { name: "Cordless Drill with Battery", model: null, img: "images/products/cordless-drill-2.webp", alt: "INGCO cordless drill with battery pack" },
-    { name: "Cordless Work Light", model: null, img: "images/products/cordless-light.webp", alt: "INGCO cordless work light with battery" }
+    { name: "Cordless Work Light", model: null, img: "images/products/cordless-light.webp", alt: "INGCO cordless work light with battery" },
+    { name: "Cordless Impact Drill 20V", model: "CIDLI205581", img: "images/products/cordless-impact-drill.webp", alt: "INGCO 20V cordless impact drill" },
+    { name: "Cordless Angle Grinder", model: "CAGLI261021", img: "images/products/cordless-angle-grinder.webp", alt: "INGCO cordless angle grinder", link: "https://wa.me/p/30082513211356297/918668029882" },
+    { name: "Cordless Impact Wrench", model: "CIWLI20451", img: "images/products/cordless-impact-wrench.webp", alt: "INGCO cordless impact wrench" }
   ],
   power: [
     { name: "Angle Grinder", model: null, img: "images/products/power-grinder.webp", alt: "INGCO angle grinder" },
-    { name: "Circular Saw", model: null, img: "images/products/power-saw-2.webp", alt: "INGCO circular saw" }
+    { name: "Circular Saw", model: null, img: "images/products/power-saw-2.webp", alt: "INGCO circular saw" },
+    { name: "Impact Drill", model: "ID6808", img: "images/products/power-impact-drill.webp", alt: "INGCO impact drill", link: "https://wa.me/p/28976645722037962/918668029882" },
+    { name: "Jig Saw", model: "JS57028", img: "images/products/power-jig-saw.webp", alt: "INGCO jig saw", link: "https://wa.me/p/29339515705713850/918668029882" },
+    { name: "Rotary Hammer", model: "RGH9028", img: "images/products/power-rotary-hammer.webp", alt: "INGCO rotary hammer", link: "https://wa.me/p/29334688192819504/918668029882" }
   ],
   hand: [
     { name: "Combination Pliers", model: null, img: "images/products/hand-pliers-1.webp", alt: "INGCO combination pliers" },
     { name: "Screwdrivers", model: null, img: "images/products/hand-screwdrivers.webp", alt: "INGCO screwdrivers" },
     { name: "Spanner", model: null, img: "images/products/hand-wrench.webp", alt: "INGCO spanner" },
-    { name: "Measuring Tape", model: null, img: "images/products/hand-tape.webp", alt: "INGCO measuring tape" }
+    { name: "Measuring Tape", model: null, img: "images/products/hand-tape.webp", alt: "INGCO measuring tape" },
+    { name: "148 Pcs Tools Set", model: "HKTHP41482", img: "images/products/hand-tool-set.webp", alt: "INGCO 148 piece tools set", link: "https://wa.me/p/29973712092233252/918668029882" },
+    { name: "Adjustable Wrench", model: "HADW131102", img: "images/products/hand-adjustable-wrench.webp", alt: "INGCO adjustable wrench", link: "https://wa.me/p/29575424955475810/918668029882" },
+    { name: "Claw Hammer", model: "HCH81008", img: "images/products/hand-claw-hammer.webp", alt: "INGCO claw hammer", link: "https://wa.me/p/29243313495310258/918668029882" }
   ]
 };
