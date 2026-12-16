@@ -17,9 +17,10 @@
         return n;
     }
 
-    function waButton(text) {
+    // href (optional): a direct WhatsApp catalogue product link. If missing, opens a chat with the message.
+    function waButton(text, href) {
         var a = el("a", "btn btn-whatsapp");
-        a.href = waLink(text);
+        a.href = href || waLink(text);
         a.target = "_blank";
         a.rel = "noopener noreferrer";
         a.innerHTML = icon + " WhatsApp Enquiry";
@@ -39,7 +40,7 @@
         body.appendChild(el("p", "", p.desc || "Genuine INGCO product. Message us for available models, specifications and price."));
 
         var msg = "Hello Selvam Tools, I would like to enquire about: " + p.name + (p.model ? " (Model: " + p.model + ")" : "") + ".";
-        body.appendChild(waButton(msg));
+        body.appendChild(waButton(msg, p.link));
 
         card.appendChild(imgBox);
         card.appendChild(body);
