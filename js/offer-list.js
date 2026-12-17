@@ -17,7 +17,7 @@ window.SELVAM_OFFER_DATE = "2026-12-17";
 
 window.SELVAM_OFFERS = [
   // SAMPLE products with sample prices - replace with your real offers
-  { name: "Jig Saw (SAMPLE)", model: "JS57028", img: "images/products/power-jig-saw.webp", price: 3500, offer: 2999, link: "https://wa.me/p/29339515705713850/918668029882" },
-  { name: "Rotary Hammer (SAMPLE)", model: "RGH9028", img: "images/products/power-rotary-hammer.webp", price: 7500, offer: 6499, link: "https://wa.me/p/29334688192819504/918668029882" },
-  { name: "Impact Drill (SAMPLE)", model: "ID6808", img: "images/products/power-impact-drill.webp", price: 3200, offer: 2799, link: "https://wa.me/p/28976645722037962/918668029882" }
+  { name: "Jig Saw (SAMPLE)", model: "JS57028", img: "images/products/power-jig-saw.webp", price: 3500, offer: 2699, link: "https://wa.me/p/29339515705713850/918668029882" },
+  { name: "Rotary Hammer (SAMPLE)", model: "RGH9028", img: "images/products/power-rotary-hammer.webp", price: 7500, offer: 4999, link: "https://wa.me/p/29334688192819504/918668029882" },
+  { name: "Impact Drill (SAMPLE)", model: "ID6808", img: "images/products/power-impact-drill.webp", price: 3200, offer: 1999, link: "https://wa.me/p/28976645722037962/918668029882" }
 ];
