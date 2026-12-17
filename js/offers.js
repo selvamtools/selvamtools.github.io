@@ -13,12 +13,6 @@
     var offerDate = window.SELVAM_OFFER_DATE || today;
     var isToday = offerDate === today;
 
-    var dateEl = document.getElementById("offer-date");
-    if (dateEl) {
-        dateEl.textContent = isToday
-            ? "Valid today: " + now.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" })
-            : "Fresh deals coming soon";
-    }
 
     function el(tag, cls, text) {
         var n = document.createElement(tag);
@@ -85,6 +79,23 @@
             sp.appendChild(d);
         }
         panel.insertBefore(sp, panel.firstChild);
+    }
+
+    // ---- 3D tilt: cards lean towards the mouse (desktop only) ----
+    // 3D TILT
+    var canHover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+    if (canHover && !calm) {
+        grid.querySelectorAll(".offer-card").forEach(function (c) {
+            c.addEventListener("mousemove", function (e) {
+                var r = c.getBoundingClientRect();
+                c.style.setProperty("--tx", ((e.clientX - r.left) / r.width * 2 - 1).toFixed(3));
+                c.style.setProperty("--ty", ((e.clientY - r.top) / r.height * 2 - 1).toFixed(3));
+            });
+            c.addEventListener("mouseleave", function () {
+                c.style.setProperty("--tx", 0);
+                c.style.setProperty("--ty", 0);
+            });
+        });
     }
 
     // ---- Countdown to the end of today ----
