@@ -13,7 +13,7 @@
 //  offer  : today's offer price in rupees
 //  link   : (optional) WhatsApp catalogue link of this product
 // =====================================================================
-window.SELVAM_OFFER_DATE = "2026-12-17";
+window.SELVAM_OFFER_DATE = "2026-12-18";
 
 window.SELVAM_OFFERS = [
   // SAMPLE products with sample prices - replace with your real offers
