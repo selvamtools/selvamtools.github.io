@@ -1,20 +1,17 @@
-SELVAM TOOLS – OFFER CAROUSEL FIX
+SELVAM TOOLS – FINAL OFFER UPDATE (CONTACT POSITION FIXED)
 
-Replace these two existing website files:
-1. js/offers.js
-2. css/offers.css
+Replace these files:
+- index.html
+- js/offers.js
+- css/offers.css
 
-Also copy the included product image into:
-images/products/combo-cosli23056.webp
-(If you already copied this image from the previous ZIP, you can skip this step.)
+Copy images/products/combo-cosli23056.webp into your existing images/products/ folder.
 
-What this update changes:
-- Restores the horizontal one-row product carousel. Products will not wrap below.
-- Keeps the circular left/right arrows.
-- Shows up to three full product cards on desktop, with the next card peeking in at the right.
-- Each arrow click moves exactly one product along the row.
-- Keeps the existing card design, countdown, WhatsApp buttons and daily offer sets.
-- Removes only the second product in Set 1 (COSLI260882) from the offers carousel.
-- Keeps COSLI23056 in the offers list.
+Verified changes:
+- Bottom "Contact on WhatsApp" button is present directly below the offer carousel.
+- Top "Call Shop Now" button remains.
+- "Price on WhatsApp" label is removed from offer cards.
+- Each "Get this offer" button uses its exact WhatsApp catalogue product link.
+- Original offer card design, countdown, horizontal scrolling, arrows and other page sections are retained.
 
-After replacing, commit/push to GitHub and hard-refresh the website with Ctrl+F5.
+After replacing, commit/push to GitHub and hard-refresh (Ctrl+F5).

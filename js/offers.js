@@ -32,10 +32,10 @@
 
         /* ===== SET 1 : cordless combo kits (packed in carrying case) ===== */
         [
-            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", desc: "20V \u00B7 1350 / 850 / 405 Nm wrenches \u00B7 2\u00D75.0Ah batteries \u00B7 charger \u00B7 carry case", img: "images/products/combo-cosli260788.webp" },
-            { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", desc: "20V \u00B7 impact drill + impact wrench \u00B7 2\u00D72.0Ah \u00B7 charger \u00B7 47 pcs accessories \u00B7 carry case", img: "images/products/combo-ckli20286.webp" },
-            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", desc: "20V \u00B7 angle grinder + impact drill \u00B7 2\u00D74.0Ah \u00B7 charger \u00B7 carry case", img: "images/products/combo-ckli2025610.webp" },
-            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", img: "images/products/combo-cosli23056.webp" }
+            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20900.24, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 11491, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
+            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6912, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
         ],
 
         /* ===== SET 2 : combo kit + tool sets (packed in carrying case) ===== */
@@ -69,9 +69,7 @@
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 
     function waLink(p) {
-        var msg = "Hello Selvam Tools, I am interested in today's special offer: " + p.name +
-                  (p.model ? " (Model: " + p.model + ")" : "") + ". Please share the details.";
-        return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
+        return "https://wa.me/" + WHATSAPP;
     }
 
     function card(p) {
@@ -93,10 +91,10 @@
             pr.appendChild(el("s", "offer-was", money(p.price)));
             b.appendChild(pr);
             b.appendChild(el("div", "offer-save", "You save " + money(p.price - p.offer)));
-        } else {
-            b.appendChild(el("div", "offer-ask", "Price on WhatsApp"));
         }
         var a = el("a", "btn btn-whatsapp offer-btn", "Get this offer");
+        // Use the exact WhatsApp catalogue product link when one is supplied.
+        // Fallback opens WhatsApp without a pre-filled message or price.
         a.href = p.link || waLink(p); a.target = "_blank"; a.rel = "noopener noreferrer";
         b.appendChild(a); c.appendChild(b);
 
