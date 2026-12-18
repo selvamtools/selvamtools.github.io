@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Selvam Tools | Authorised INGCO Dealers</title>
-    <link rel="icon" type="image/jpeg" href="images/ilogo1.png">
+    <link rel="icon" type="image/png" href="images/ilogo1.png">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/products.css">
     <link rel="stylesheet" href="css/offers.css">
@@ -33,11 +33,8 @@
     </header>
 
     <!-- =========================================================
-         HERO SECTION
-         ========================================================= -->
-    <!-- =========================================================
          TODAY'S SPECIAL OFFER (replaces the old hero section)
-         Daily offers are edited in js/offer-list.js
+         Offers are edited in js/offers.js (one file, 24-hour loop)
          ========================================================= -->
     <section class="offer-hero" id="offers">
         <div class="container">
@@ -53,7 +50,11 @@
             </div>
 
             <!-- OFFER PRODUCTS LIST (filled from js/offer-list.js) -->
-            <div id="offer-grid" class="offer-grid"></div>
+            <div class="offer-slider">
+                <button type="button" class="offer-arrow offer-prev" aria-label="Previous offers" hidden>&lsaquo;</button>
+                <div id="offer-grid" class="offer-grid"></div>
+                <button type="button" class="offer-arrow offer-next" aria-label="Next offers" hidden>&rsaquo;</button>
+            </div>
 
             <!-- CONTACT BUTTON (below the offers) -->
             <div class="offer-cta">
@@ -84,6 +85,7 @@
     <img class="hero-img" src="images/products/power-banner.webp" alt="INGCO angle grinder, circular saw and electric drill" loading="lazy">
 </div>
                 <div class="banner-label"><span class="chev">&rsaquo;</span><span><strong>Power Tools</strong><small>Work smarter, not harder</small></span></div>
+            </a>
             <a class="banner" href="hand-tools.html" aria-label="Hand Tools &amp; Toolkits - view products">
     <div class="banner-stage is-single">
     <img class="hero-img" src="images/products/hand-banner.webp" alt="INGCO pliers, screwdrivers, spanner and measuring tape" loading="lazy">
@@ -118,7 +120,7 @@
                     <div class="contact-item">
                         <strong>Email</strong>
                         <!-- EDIT EMAIL -->
-                        <a href="selvarajchellapa@gmail.com">selvarajchellapa@gmail.com</a>
+                        <a href="mailto:selvarajchellapa@gmail.com">selvarajchellapa@gmail.com</a>
                     </div>
 
                     <div class="contact-item">
@@ -171,7 +173,6 @@
         </div>
     </footer>
 
-    <script src="js/offer-list.js" defer></script>
     <script src="js/offers.js" defer></script>
     <script src="js/main.js" defer></script>
 </body>
