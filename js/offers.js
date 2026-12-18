@@ -33,9 +33,9 @@
         /* ===== SET 1 : cordless combo kits (packed in carrying case) ===== */
         [
             { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", desc: "20V \u00B7 1350 / 850 / 405 Nm wrenches \u00B7 2\u00D75.0Ah batteries \u00B7 charger \u00B7 carry case", img: "images/products/combo-cosli260788.webp" },
-            { name: "Cordless Combo Kit \u2013 Wrench, Ratchet & Lamp", model: "COSLI260882", desc: "20V \u00B7 impact wrench + drive ratchet + work lamp \u00B7 2\u00D74.0Ah \u00B7 charger \u00B7 carry case", img: "images/products/combo-cosli260882.webp" },
             { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", desc: "20V \u00B7 impact drill + impact wrench \u00B7 2\u00D72.0Ah \u00B7 charger \u00B7 47 pcs accessories \u00B7 carry case", img: "images/products/combo-ckli20286.webp" },
-            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", desc: "20V \u00B7 angle grinder + impact drill \u00B7 2\u00D74.0Ah \u00B7 charger \u00B7 carry case", img: "images/products/combo-ckli2025610.webp" }
+            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", desc: "20V \u00B7 angle grinder + impact drill \u00B7 2\u00D74.0Ah \u00B7 charger \u00B7 carry case", img: "images/products/combo-ckli2025610.webp" },
+            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", img: "images/products/combo-cosli23056.webp" }
         ],
 
         /* ===== SET 2 : combo kit + tool sets (packed in carrying case) ===== */
@@ -87,7 +87,6 @@
         var b = el("div", "offer-body");
         b.appendChild(el("h3", "", p.name));
         if (p.model) b.appendChild(el("div", "offer-model", "Model: " + p.model));
-        if (p.desc) b.appendChild(el("p", "offer-desc", p.desc));
         if (hasPrice) {
             var pr = el("div", "offer-price");
             pr.appendChild(el("strong", "offer-now", money(p.offer)));
@@ -95,7 +94,7 @@
             b.appendChild(pr);
             b.appendChild(el("div", "offer-save", "You save " + money(p.price - p.offer)));
         } else {
-            b.appendChild(el("div", "offer-ask", "Special combo price \u2013 ask on WhatsApp"));
+            b.appendChild(el("div", "offer-ask", "Price on WhatsApp"));
         }
         var a = el("a", "btn btn-whatsapp offer-btn", "Get this offer");
         a.href = p.link || waLink(p); a.target = "_blank"; a.rel = "noopener noreferrer";
@@ -123,8 +122,8 @@
         var first = grid.querySelector(".offer-card"); if (!first) return;
         var gap = parseFloat(getComputedStyle(grid).columnGap) || 16;
         var step = first.offsetWidth + gap;
-        var visible = Math.max(1, Math.floor((grid.clientWidth + gap) / step));
-        grid.scrollBy({ left: dir * step * visible, behavior: reduceMotion ? "auto" : "smooth" });
+        // Move exactly one product per arrow click; keep the other cards in the row.
+        grid.scrollBy({ left: dir * step, behavior: reduceMotion ? "auto" : "smooth" });
     }
     if (prev && next) {
         prev.addEventListener("click", function () { slide(-1); });

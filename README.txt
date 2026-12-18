@@ -1,10 +1,20 @@
-SELVAM TOOLS - OFFER UPDATE
+SELVAM TOOLS – OFFER CAROUSEL FIX
 
-1. Unzip this folder.
-2. Copy index.html, the css folder and the js folder into your main website folder.
-   Choose MERGE for folders and REPLACE for files.
-3. In your main folder, DELETE js/offer-list.js (it is not used any more).
-4. Refresh the browser with Ctrl + F5.
+Replace these two existing website files:
+1. js/offers.js
+2. css/offers.css
 
-If a product photo does not show, open js/offers.js and fix the file name in that product's img: line.
-Files in this zip: index.html, css/offers.css, js/offers.js
+Also copy the included product image into:
+images/products/combo-cosli23056.webp
+(If you already copied this image from the previous ZIP, you can skip this step.)
+
+What this update changes:
+- Restores the horizontal one-row product carousel. Products will not wrap below.
+- Keeps the circular left/right arrows.
+- Shows up to three full product cards on desktop, with the next card peeking in at the right.
+- Each arrow click moves exactly one product along the row.
+- Keeps the existing card design, countdown, WhatsApp buttons and daily offer sets.
+- Removes only the second product in Set 1 (COSLI260882) from the offers carousel.
+- Keeps COSLI23056 in the offers list.
+
+After replacing, commit/push to GitHub and hard-refresh the website with Ctrl+F5.
