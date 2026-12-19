@@ -15,7 +15,7 @@
 
 /* the framed card */
 .offer-hero .container{
-  position:relative; overflow:hidden; max-width:1080px; margin:0 auto; padding:20px 22px 24px;
+  position:relative; overflow:hidden; max-width:1200px; margin:0 auto; padding:20px 22px 24px;
   border:2px solid transparent; border-radius:22px;
   background:
     radial-gradient(ellipse at 50% -10%, rgba(255,184,28,.25), transparent 65%) padding-box,
@@ -54,9 +54,20 @@
 .offer-cta{margin:14px 0; display:flex; justify-content:center}
 .offer-hero .btn-icon{width:1.2em; height:1.2em; fill:currentColor; vertical-align:-.2em; margin-right:.4em}
 
-.offer-grid{display:flex; flex-wrap:wrap; justify-content:center; gap:16px; margin:6px 0}
+.offer-slider{position:relative}
+/* the row of cards slides sideways */
+.offer-grid{
+  display:flex; flex-wrap:nowrap; gap:16px;
+  overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; -webkit-overflow-scrolling:touch;
+  padding:14px 12px 22px; margin:-8px -4px 0;
+  scroll-padding:0 12px;
+}
+.offer-grid::-webkit-scrollbar{display:none}
+/* few cards: centred. many cards: start at the left and slide */
+.offer-grid > :first-child{margin-left:auto}
+.offer-grid > :last-child{margin-right:auto}
 .offer-card{
-  position:relative; box-sizing:border-box; width:310px; display:flex; flex-direction:column; text-align:left; color:#fff; overflow:hidden;
+  position:relative; box-sizing:border-box; flex:0 0 360px; width:360px; scroll-snap-align:start; display:flex; flex-direction:column; text-align:left; color:#fff; overflow:hidden;
   border-radius:14px; border:1px solid rgba(255,184,28,.7);
   background:linear-gradient(180deg,#2b2b2b 0%,#181818 100%);
   box-shadow:0 0 0 1px rgba(0,0,0,.6), 0 8px 22px rgba(0,0,0,.55), 0 0 18px rgba(255,184,28,.18);
@@ -97,7 +108,7 @@
   background:rgba(0,0,0,.3); filter:blur(5px); animation:offer-shadow 3.4s ease-in-out infinite;
 }
 .offer-img img{
-  position:relative; z-index:1; display:block; width:100%; height:215px; object-fit:contain;
+  position:relative; z-index:1; display:block; width:100%; height:280px; object-fit:contain;
   mix-blend-mode:multiply; /* the white photo background melts into the glow */
   transform:translate(calc(var(--tx,0)*-8px), calc(var(--ty,0)*-6px)) scale(1.05);
   transition:transform .18s ease-out;
@@ -108,13 +119,13 @@
 @keyframes offer-float{0%,100%{translate:0 0}50%{translate:0 -9px}}
 @keyframes offer-shadow{0%,100%{transform:scaleX(1);opacity:.55}50%{transform:scaleX(.78);opacity:.3}}
 .offer-body{padding:10px 12px 14px; flex:1; display:flex; flex-direction:column}
-.offer-body h3{margin:0 0 2px; font-size:1.08rem; line-height:1.25; color:#fff}
-.offer-model{font-size:.72rem; color:#aaa; font-weight:600}
+.offer-body h3{margin:0 0 3px; font-size:1.18rem; line-height:1.25; color:#fff}
+.offer-model{font-size:.8rem; color:#aaa; font-weight:600}
 .offer-price{display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 8px; margin:8px 0 0}
-.offer-now{font-size:1.65rem; color:#ffb81c; line-height:1; text-shadow:0 0 12px rgba(255,184,28,.45)}
+.offer-now{font-size:1.9rem; color:#ffb81c; line-height:1; text-shadow:0 0 12px rgba(255,184,28,.45)}
 .offer-was{color:#999; font-size:.85rem}
 .offer-save{margin:3px 0 10px; color:#5be07a; font-weight:700; font-size:.78rem}
-.offer-btn{margin-top:auto; display:block; text-align:center; width:100%; box-sizing:border-box; padding:8px 10px; font-size:.82rem; border-radius:8px}
+.offer-btn{margin-top:auto; display:block; text-align:center; width:100%; box-sizing:border-box; padding:10px 12px; font-size:.92rem; border-radius:8px}
 
 .offer-empty{max-width:520px; padding:26px 22px; border:2px dashed #ffb81c; border-radius:14px; background:rgba(255,255,255,.04)}
 .offer-empty h3{margin:0 0 8px; color:#ffb81c; font-size:1.4rem}
@@ -124,9 +135,9 @@
   .offer-hero{padding:22px 10px 26px}
   .offer-hero .container{padding:16px 12px 20px}
   .offer-grid{gap:12px}
-  .offer-card{width:calc(50% - 6px); max-width:200px}
-  .offer-img img{height:118px}
-  .offer-img::before{width:260px; height:260px; margin:-130px 0 0 -130px}
+  .offer-card{flex:0 0 82%; width:82%; max-width:330px}
+  .offer-img img{height:230px}
+  .offer-img::before{width:300px; height:300px; margin:-150px 0 0 -150px}
 }
 
 /* ===== extra graphics ===== */
@@ -174,3 +185,62 @@
 }
 
 @media (max-width:600px){ .offer-hero h1{padding:6px 24px} }
+
+/* ===== card text lines ===== */
+.offer-desc{margin:6px 0 0; color:#bdbdbd; font-size:.74rem; line-height:1.4}
+.offer-ask{
+  margin:9px 0 11px; padding:7px 8px; text-align:center; border-radius:8px;
+  border:1px dashed #ffb81c; color:#ffb81c; font-weight:800; font-size:.78rem;
+}
+.offer-noimg{
+  position:relative; z-index:1; height:215px; display:flex; align-items:center; justify-content:center;
+  color:#7a5a00; font-weight:900; font-size:1.1rem; text-align:center; padding:0 12px;
+}
+
+/* ===== Slider arrows: round gold buttons ===== */
+.offer-slider .offer-arrow{
+  position:absolute; top:160px; margin-top:-24px; width:48px; height:48px; padding:0 0 5px;
+  display:flex; align-items:center; justify-content:center;
+  border-radius:50%; border:2px solid #FFF3C4; background:linear-gradient(145deg,#FFD24D,#FF9A1F);
+  color:#111; font-size:2rem; font-weight:900; line-height:1; cursor:pointer; z-index:5;
+  box-shadow:0 6px 16px rgba(0,0,0,.55), 0 0 18px rgba(255,184,28,.55);
+  transition:scale .15s ease, box-shadow .2s ease, opacity .2s ease;
+}
+.offer-slider .offer-arrow[hidden]{display:none}
+.offer-slider .offer-prev{left:-12px}
+.offer-slider .offer-next{right:-12px}
+.offer-slider .offer-arrow:hover{scale:1.12; box-shadow:0 8px 20px rgba(0,0,0,.6), 0 0 28px rgba(255,184,28,.9)}
+.offer-slider .offer-arrow:hover{animation:none}
+.offer-slider .offer-arrow:active{scale:.94}
+.offer-slider .offer-arrow:focus-visible{outline:3px solid #fff; outline-offset:3px}
+.offer-slider .offer-arrow:disabled{opacity:.35; cursor:default; box-shadow:none; scale:1; animation:none}
+.offer-slider .offer-next:not(:disabled){animation:offer-nudge-r 1.6s ease-in-out infinite}
+.offer-slider .offer-prev:not(:disabled){animation:offer-nudge-l 1.6s ease-in-out infinite}
+@keyframes offer-nudge-r{0%,100%{translate:0 0}50%{translate:5px 0}}
+@keyframes offer-nudge-l{0%,100%{translate:0 0}50%{translate:-5px 0}}
+@media (max-width:600px){
+  .offer-slider .offer-arrow{width:40px; height:40px; top:137px; margin-top:-20px; font-size:1.7rem}
+  .offer-slider .offer-prev{left:-8px}
+  .offer-slider .offer-next{right:-8px}
+}
+@media (prefers-reduced-motion:reduce){ .offer-slider .offer-arrow{animation:none !important; transition:none} }
+
+/* ===== timer + call button on ONE line ===== */
+.offer-bar{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:12px 24px; margin:0 0 14px}
+.offer-bar .offer-timer{margin:0}
+.offer-bar .btn{white-space:nowrap; padding:11px 24px}
+@media (max-width:600px){
+  .offer-bar{gap:8px 10px}
+  .offer-bar .btn{padding:9px 14px; font-size:.9rem}
+  .offer-bar .offer-timer{gap:5px}
+  .offer-bar .t-label{display:none}
+  .offer-bar .t-unit{min-width:40px; padding:3px 5px 2px}
+  .offer-bar .t-unit b{font-size:1.05rem}
+}
+@media (max-width:380px){
+  .offer-bar{gap:6px 8px}
+  .offer-bar .btn{padding:8px 10px; font-size:.8rem}
+  .offer-bar .btn .btn-icon{margin-right:.25em}
+  .offer-bar .t-unit{min-width:34px; padding:3px 3px 2px}
+  .offer-bar .t-unit b{font-size:.95rem}
+}
