@@ -32,10 +32,10 @@
 
         /* ===== SET 1 : cordless combo kits (packed in carrying case) ===== */
         [
-            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20900.24, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
-            { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
-            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 11491, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
-            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6912, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
+            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20999, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
+            // { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 10499, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
+            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6499, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
         ],
 
         /* ===== SET 2 : combo kit + tool sets (packed in carrying case) ===== */
