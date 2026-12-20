@@ -30,9 +30,9 @@ window.SELVAM_OFFER_CHANGE_AT = "10:00";
 window.SELVAM_OFFER_SETS = [
   // ---------- SET 1 : cordless combo kits (prices as in the WhatsApp catalogue) ----------
   [
-    { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", img: "images/products/combo-cosli260788.webp", price: 29000, offer: 20900.24 },
-    { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", img: "images/products/combo-ckli20286.webp", price: 10300, offer: 8899 },
-    { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", img: "images/products/combo-ckli2025610.webp", price: 13300, offer: 11491 },
-    { name: "Cordless Combo Kit \u2013 Impact Wrench & Lamp", model: "COSLI23056", img: "images/products/combo-cosli23056.webp", price: 8500, offer: 6912 }
+    { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", img: "images/products/combo-cosli260788.webp", price: 29000, offer: 20999.24 },
+    // { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", img: "images/products/combo-ckli20286.webp", price: 10300, offer: 8899 },
+    { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", img: "images/products/combo-ckli2025610.webp", price: 13300, offer: 10499 },
+    { name: "Cordless Combo Kit \u2013 Impact Wrench & Lamp", model: "COSLI23056", img: "images/products/combo-cosli23056.webp", price: 8500, offer: 6499 }
   ]
 ];
