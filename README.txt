@@ -1,17 +1,10 @@
-SELVAM TOOLS – FINAL OFFER UPDATE (CONTACT POSITION FIXED)
+SELVAM TOOLS - FIXED PRODUCTS 11 TO 20
 
-Replace these files:
-- index.html
-- js/offers.js
-- css/offers.css
+Replace only js/products.js with the products.js in this ZIP.
 
-Copy images/products/combo-cosli23056.webp into your existing images/products/ folder.
+Fixed: missing commas between the existing last Power Tools / Hand Tools products and the newly added products.
+Added: 6 Power Tools and 4 Hand Tools listings with the supplied WhatsApp catalogue links.
+Removed: 148 Pcs Tools Set (HKTHP41482).
+Kept: all other existing products and existing website HTML/CSS/layout.
 
-Verified changes:
-- Bottom "Contact on WhatsApp" button is present directly below the offer carousel.
-- Top "Call Shop Now" button remains.
-- "Price on WhatsApp" label is removed from offer cards.
-- Each "Get this offer" button uses its exact WhatsApp catalogue product link.
-- Original offer card design, countdown, horizontal scrolling, arrows and other page sections are retained.
-
-After replacing, commit/push to GitHub and hard-refresh (Ctrl+F5).
+The ten new products still use temporary image placeholders because product photos were not supplied.

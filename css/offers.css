@@ -93,7 +93,7 @@
   box-shadow:0 3px 8px rgba(229,57,53,.5);
 }
 .offer-img{
-  position:relative; isolation:isolate; overflow:hidden; margin:0; padding:16px 10px 6px;
+  position:relative; isolation:isolate; overflow:hidden; margin:0; padding:12px 10px 4px;
   background:radial-gradient(circle at 50% 45%,#ffffff 0%,#ffeaa6 100%);
 }
 /* slowly turning sunburst rays behind the product */
@@ -108,7 +108,7 @@
   background:rgba(0,0,0,.3); filter:blur(5px); animation:offer-shadow 3.4s ease-in-out infinite;
 }
 .offer-img img{
-  position:relative; z-index:1; display:block; width:100%; height:280px; object-fit:contain;
+  position:relative; z-index:1; display:block; width:100%; height:225px; object-fit:contain;
   mix-blend-mode:multiply; /* the white photo background melts into the glow */
   transform:translate(calc(var(--tx,0)*-8px), calc(var(--ty,0)*-6px)) scale(1.05);
   transition:transform .18s ease-out;
@@ -136,7 +136,7 @@
   .offer-hero .container{padding:16px 12px 20px}
   .offer-grid{gap:12px}
   .offer-card{flex:0 0 82%; width:82%; max-width:330px}
-  .offer-img img{height:230px}
+  .offer-img img{height:190px}
   .offer-img::before{width:300px; height:300px; margin:-150px 0 0 -150px}
 }
 
@@ -199,7 +199,7 @@
 
 /* ===== Slider arrows: round gold buttons ===== */
 .offer-slider .offer-arrow{
-  position:absolute; top:160px; margin-top:-24px; width:48px; height:48px; padding:0 0 5px;
+  position:absolute; top:132px; margin-top:-24px; width:48px; height:48px; padding:0 0 5px;
   display:flex; align-items:center; justify-content:center;
   border-radius:50%; border:2px solid #FFF3C4; background:linear-gradient(145deg,#FFD24D,#FF9A1F);
   color:#111; font-size:2rem; font-weight:900; line-height:1; cursor:pointer; z-index:5;
@@ -219,7 +219,7 @@
 @keyframes offer-nudge-r{0%,100%{translate:0 0}50%{translate:5px 0}}
 @keyframes offer-nudge-l{0%,100%{translate:0 0}50%{translate:-5px 0}}
 @media (max-width:600px){
-  .offer-slider .offer-arrow{width:40px; height:40px; top:137px; margin-top:-20px; font-size:1.7rem}
+  .offer-slider .offer-arrow{width:40px; height:40px; top:114px; margin-top:-20px; font-size:1.7rem}
   .offer-slider .offer-prev{left:-8px}
   .offer-slider .offer-next{right:-8px}
 }
