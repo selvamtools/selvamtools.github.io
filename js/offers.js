@@ -39,13 +39,21 @@
        To add a product: add it to P above, then put P.yourName inside a set.
        To add a set: add one more line at the END of the list. */
     var SETS = [
-        [P.wrenches3, P.drillWrench, P.grinderDrill, P.wrenchLamp],   /* Set 1 : all four */
-        [P.drillWrench, P.grinderDrill, P.wrenchLamp],                /* Set 2 */
-        [P.grinderDrill, P.wrenchLamp, P.wrenches3],                  /* Set 3 */
-        [P.wrenchLamp, P.wrenches3, P.drillWrench],                   /* Set 4 */
-        [P.wrenches3, P.grinderDrill, P.wrenchLamp],                  /* Set 5 */
-        [P.drillWrench, P.wrenches3],                                 /* Set 6 */
-        [P.grinderDrill, P.wrenchLamp]                                /* Set 7 */
+
+        /* ===== SET 1 : cordless combo kits (packed in carrying case) ===== */
+        [
+            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20900.24, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 11491, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
+            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6912, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
+        ],
+
+        /* ===== SET 2 : combo kit + tool sets (packed in carrying case) ===== */
+        [
+            { name: "Cordless Combo Kit \u2013 Drill & Laser Distance", model: "CKLI20686", desc: "20V impact drill + 85 m laser distance detector \u00B7 2\u00D72.0Ah \u00B7 charger \u00B7 carry case", img: "images/products/combo-ckli20686.webp" },
+            { name: "148 Pcs Tools Set with Cordless Drill", model: "HKTHP41482", desc: "148-piece hand tool set with 12V cordless drill \u00B7 carry case", img: "images/products/combo-hkthp41482.webp", link: "https://wa.me/p/29973712092233252/918668029882" },
+            { name: "166 Pcs Tools Set with Cordless Drill", model: "HKTHP41662", desc: "166-piece hand tool set with 20V cordless impact drill \u00B7 carry case", img: "images/products/combo-hkthp41662.webp" }
+        ]
     ];
 
     /* ==================== CODE (no need to edit below) ==================== */
