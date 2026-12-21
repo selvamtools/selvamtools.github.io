@@ -12,11 +12,19 @@ window.SELVAM_PRODUCTS = {
   power: [
     { name: "Impact Drill", model: "ID6808", img: "images/products/power-impact-drill.webp", alt: "INGCO impact drill", link: "https://wa.me/p/28976645722037962/918668029882" },
     { name: "Jig Saw", model: "JS57028", img: "images/products/power-jig-saw.webp", alt: "INGCO jig saw", link: "https://wa.me/p/29339515705713850/918668029882" },
-    { name: "Rotary Hammer", model: "RGH9028", img: "images/products/power-rotary-hammer.webp", alt: "INGCO rotary hammer", link: "https://wa.me/p/29334688192819504/918668029882" }
+    { name: "Rotary Hammer", model: "RGH9028", img: "images/products/power-rotary-hammer.webp", alt: "INGCO rotary hammer", link: "https://wa.me/p/29334688192819504/918668029882" },
+    { name: "Aspirator Blower 400W", model: "AB4068", img: "images/products/power-aspirator-blower-400w.webp", alt: "INGCO aspirator blower 400W", desc: "400W \u00B7 16,000 rpm \u00B7 3.2 m\u00B3/min \u00B7 2 m cable \u00B7 dust bag included", link: "https://wa.me/p/29152145054478731/918668029882" },
+    { name: "Aspirator Blower 650W", model: "AB6508", img: "images/products/power-aspirator-blower-650w.webp", alt: "INGCO aspirator blower 650W with variable speed", desc: "650W \u00B7 0\u201316,500 rpm \u00B7 variable speed \u00B7 0\u20134.0 m\u00B3/min \u00B7 dust bag included", link: "https://wa.me/p/30650391384561008/918668029882" },
+    { name: "Aspirator Blower 800W", model: "AB8038", img: "images/products/power-aspirator-blower-800w.webp", alt: "INGCO aspirator blower 800W with flexible tube and nozzles", desc: "800W \u00B7 variable speed \u00B7 0\u20134.5 m\u00B3/min \u00B7 dust bag, flexible tube, 2 nozzles, spare carbon brushes", link: "https://wa.me/p/29732376219731698/918668029882" },
+    { name: "Angle Grinder 750W", model: "AG750282", img: "images/products/power-angle-grinder-750w.webp", alt: "INGCO angle grinder 750W, 100 mm", desc: "750W \u00B7 100 mm disc \u00B7 M10 \u00B7 12,000 rpm \u00B7 side handle \u00B7 disc not included", link: "https://wa.me/p/29584515101190438/918668029882" },
+    { name: "Angle Grinder 900W (100 mm)", model: "AG900282", img: "images/products/power-angle-grinder-900w-100mm.webp", alt: "INGCO angle grinder 900W, 100 mm", desc: "900W \u00B7 100 mm disc \u00B7 M10 \u00B7 12,000 rpm \u00B7 side handle \u00B7 disc not included", link: "https://wa.me/p/29340962492236223/918668029882" },
+    { name: "Angle Grinder 900W (125 mm)", model: "AG90028", img: "images/products/power-angle-grinder-900w-125mm.webp", alt: "INGCO angle grinder 900W, 125 mm", desc: "900W \u00B7 125 mm disc \u00B7 M14 \u00B7 12,000 rpm \u00B7 side handle \u00B7 disc not included", link: "https://wa.me/p/29101110712892065/918668029882" },
+    { name: "Air Compressor 50L", model: "ACS112501", img: "images/products/power-air-compressor-50l.webp", alt: "INGCO 50 litre oil-free air compressor", desc: "1200W (1.6 HP) \u00B7 50 L tank \u00B7 oil-free \u00B7 max 8 bar \u00B7 75 dB", link: "https://wa.me/p/40809832655329145/918668029882" },
+    { name: "Auto Air Compressor 12V", model: "AAC1408", img: "images/products/power-auto-air-compressor.webp", alt: "INGCO 12V auto air compressor with work light", desc: "12V \u00B7 max 140 PSI (10 bar) \u00B7 35 L/min \u00B7 work light \u00B7 3 m cigarette-lighter cord \u00B7 4 adapters", link: "https://wa.me/p/29326510573665274/918668029882" }
   ],
   hand: [
-    { name: "148 Pcs Tools Set", model: "HKTHP41482", img: "images/products/hand-tool-set.webp", alt: "INGCO 148 piece tools set", link: "https://wa.me/p/29973712092233252/918668029882" },
     { name: "Adjustable Wrench", model: "HADW131102", img: "images/products/hand-adjustable-wrench.webp", alt: "INGCO adjustable wrench", link: "https://wa.me/p/29575424955475810/918668029882" },
-    { name: "Claw Hammer", model: "HCH81008", img: "images/products/hand-claw-hammer.webp", alt: "INGCO claw hammer", link: "https://wa.me/p/29243313495310258/918668029882" }
+    { name: "Claw Hammer", model: "HCH81008", img: "images/products/hand-claw-hammer.webp", alt: "INGCO claw hammer", link: "https://wa.me/p/29243313495310258/918668029882" },
+    { name: "Square to Hex Adapter", model: "ABH60501", img: "images/products/hand-square-to-hex-adapter.webp", alt: "INGCO square to hex adapter", desc: "1/2\u2033 square to 1/4\u2033 hex \u00B7 50 mm long \u00B7 turns an impact wrench into an impact driver", link: "https://wa.me/p/29680347504936139/918668029882" }
   ]
 };

@@ -13,11 +13,11 @@
 
     /* ---------------- 1. SETTINGS ---------------- */
     var SWITCH_TIME = "10:00";   // time of day the offers change (24-hour clock, India time)
-    var SHIFT = 1;       // wrong set showing? change this number (0, 1, 2 ...) until the one you want shows
+    var SHIFT = 3;       // wrong set showing? change this number (0 to 6) until the one you want shows
     var WHATSAPP = "918668029882";
 
     /* ---------------- 2. YOUR OFFERS ----------------
-       One product = one { ... } block. Fields:
+       STEP 1 - the products. Each product is written ONCE here. Fields:
          name   : product name                          (needed)
          model  : model number                          (optional)
          desc   : one short line about what is in the box (optional)
@@ -25,17 +25,27 @@
          price  : normal price in rupees, e.g. 29000    (optional)
          offer  : offer price in rupees, e.g. 26500     (optional)
                   -> add BOTH price and offer to show the discount, "You save" and % OFF.
-                  -> leave them out to show "ask on WhatsApp" instead.
          link   : WhatsApp catalogue link of the product (optional)
-       To add a set: copy a whole [ ... ] group and put it at the END of the list. */
+       To change a price, change it here ONCE - it changes in every set. */
+    var P = {
+        wrenches3: { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20900.24, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
+        drillWrench: { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
+        grinderDrill: { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 11491, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
+        wrenchLamp: { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6912, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
+    };
+
+    /* STEP 2 - the sets. Each set is a list of the products shown for 24 hours.
+       Set 1 shows for 24 hours, then Set 2, ... Set 7, then back to Set 1.
+       To add a product: add it to P above, then put P.yourName inside a set.
+       To add a set: add one more line at the END of the list. */
     var SETS = [
 
         /* ===== SET 1 : cordless combo kits (packed in carrying case) ===== */
         [
-            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20999, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
-            // { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
-            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 10499, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
-            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6499, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
+            { name: "Cordless Combo Kit \u2013 3 Impact Wrenches", model: "COSLI260788", price: 29000, offer: 20900.24, img: "images/products/combo-cosli260788.webp", link: "https://wa.me/p/29877904838501997/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Impact Drill & Wrench", model: "CKLI20286", price: 10300, offer: 8899, img: "images/products/combo-ckli20286.webp", link: "https://wa.me/p/29755829854041840/918668029882" },
+            { name: "Cordless Combo Kit \u2013 Grinder & Impact Drill", model: "CKLI2025610", price: 13300, offer: 11491, img: "images/products/combo-ckli2025610.webp", link: "https://wa.me/p/29406031402388791/918668029882" },
+            { name: "Cordless 2 pcs Combo Kit", model: "COSLI23056", price: 8500, offer: 6912, img: "images/products/combo-cosli23056.webp", link: "https://wa.me/p/29189844667305048/918668029882" }
         ],
 
         /* ===== SET 2 : combo kit + tool sets (packed in carrying case) ===== */
