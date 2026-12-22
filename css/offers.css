@@ -244,3 +244,4 @@
   .offer-bar .t-unit{min-width:34px; padding:3px 3px 2px}
   .offer-bar .t-unit b{font-size:.95rem}
 }
+\n\n/* Offer price label for the updated catalogue cards */\n.offer-price-label{margin-top:9px;color:#bdbdbd;font-size:.76rem;font-weight:700;letter-spacing:.2px}\n.offer-price{margin-top:2px}\n
