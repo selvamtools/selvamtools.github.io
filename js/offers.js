@@ -17,21 +17,21 @@
       name: "Cordless Combo Kit – Impact Drill & Wrench",
       model: "CKLI20286",
       img: "images/products/combo-ckli20286.webp",
-      price: 10300, offer: 8899,
+      price: 10300, offer: 7999,
       link: "https://wa.me/p/29755829854041840/918668029882"
     },
     {
       name: "Cordless Combo Kit – Grinder & Impact Drill",
       model: "CKLI2025610",
       img: "images/products/combo-ckli2025610.webp",
-      price: 13300, offer: 11491,
+      price: 13300, offer: 9999,
       link: "https://wa.me/p/29406031402388791/918668029882"
     },
     {
       name: "Cordless 2 Pcs Combo Kit",
       model: "COSLI23056",
       img: "images/products/combo-cosli23056.webp",
-      price: 8500, offer: 6900,
+      price: 8500, offer: 6500,
       link: "https://wa.me/p/29189844667305048/918668029882"
     },
 
@@ -40,48 +40,48 @@
       name: "Compact Brushless Cordless Impact Drill",
       model: "CIDLI20558",
       img: "images/products/offer-cidli20558.webp",
-      price: 6800, offer: 5875,
+      price: 6800, offer: 5499,
       link: "https://wa.me/p/29587702607528905/918668029882"
     },
     {
       name: "Compact Brushless Cordless Impact Drill",
       model: "CIDLI20668",
       img: "images/products/offer-cidli20668.webp",
-      price: 8100, offer: 6998,
+      price: 8100, offer: 6299,
       link: "https://wa.me/p/29809034852034639/918668029882"
     },
     {
       name: "Cordless Impact Wrench – 550 Nm",
       model: "CIWLI2055",
       img: "images/products/offer-ciwli2055.webp",
-      price: 11700, offer: 10109,
+      price: 11700, offer: 8999,
       link: "https://wa.me/p/40327685226879256/918668029882"
     },
     {
       name: "Cordless Impact Wrench – 650 Nm",
       model: "CIWLI2065",
       img: "images/products/offer-ciwli2065.webp",
-      price: 13000, offer: 11232,
+      price: 13000, offer: 9999,
       link: "https://wa.me/p/29725345587102295/918668029882"
     },
     {
       name: "2 Pcs Cordless Combo Kit – Blower + Vacuum",
       model: "COSLI240999",
       img: "images/products/offer-cosli240999.webp",
-      price: 8300, offer: 7171
+      price: 8300, offer: 6499
     },
     {
       name: "Cordless Vacuum Cleaner",
       model: "CVLI201582",
       img: "images/products/offer-cvli201582.webp",
-      price: 6800, offer: 5875,
+      price: 6800, offer: 5299,
       link: "https://wa.me/p/29600996796179445/918668029882"
     },
     {
       name: "Cordless Pressure Washer",
       model: "CPWLI20382",
       img: "images/products/offer-cpwli20382.webp",
-      price: 5070, offer: 4380
+      price: 5070, offer: 4199
     },
     {
       name: "13-in-1 Ratchet Screwdriver Set",
