@@ -1,28 +1,16 @@
-SELVAM TOOLS - TODAY'S SPECIAL OFFER UPDATE
+SELVAM TOOLS - OFFER SECTION UPDATE
 
-This is an overlay update for your existing Selvam Tools website project.
+1. Open your website project folder.
+2. Open the js folder.
+3. Replace the existing offers.js with this offers.js file.
+4. Keep your existing offers.css and other website files unchanged.
+5. Refresh the website (Ctrl + F5).
 
-FILES INCLUDED
-- index.html
-- css/offers.css
-- js/offers.js
-- images/products/offer-*.webp (19 offer product images)
+This update has 21 products in 7 sets of 3.
+Offer price comes from the Excel "selling price per" column.
+Original price comes from the container-list PDF Dealer Price (including GST).
+Discount and You save are calculated automatically.
+The "Offer price is indicative..." disclaimer has been removed.
 
-HOW TO INSTALL
-1. Make a backup of your current project folder.
-2. Extract this ZIP.
-3. Copy the extracted files and folders into your existing website project root.
-4. Allow Windows to replace the included index.html, css/offers.css and js/offers.js.
-5. Keep all other existing folders/files (especially css/style.css, css/products.css, other pages, logos and product catalogue assets). Do NOT delete your existing project folder.
-6. Commit and push the updated files to GitHub.
-
-OFFER PRODUCTS
-- 19 products are included.
-- The two unmatched products HKTHP41723 and CKLI20686 are excluded.
-- Products rotate through 7 daily sets: six sets contain 3 products and the final set contains 1 product.
-- Each set changes at 10:00 AM India time, retaining the existing 24-hour rotation behavior.
-- Prices are rounded to the nearest rupee from the green "selling price per" column in the supplied invoice.
-- Supplied WhatsApp catalogue links are used where available. Products without a supplied product-specific link open a pre-filled enquiry to Selvam Tools with the product name and model number.
-
-IMPORTANT
-This ZIP overlays the supplied files; it is not a replacement for the entire website project. Merge it into your existing project folder so the remaining website pages, styles, logos and other assets stay intact.
+Note: Three products did not have an individual catalogue URL in the files I could verify:
+COSLI240999, CPWLI20382, AKISD1208. Their buttons open a WhatsApp enquiry with the model number.
