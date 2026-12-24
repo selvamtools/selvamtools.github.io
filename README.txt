@@ -1,16 +1,17 @@
-SELVAM TOOLS - OFFER SECTION UPDATE
+SELVAM TOOLS — SEARCH BEHAVIOUR UPDATE
 
-1. Open your website project folder.
-2. Open the js folder.
-3. Replace the existing offers.js with this offers.js file.
-4. Keep your existing offers.css and other website files unchanged.
-5. Refresh the website (Ctrl + F5).
+This update changes the search to behave like a product catalogue search:
+- Typing a product name or model code filters the page to matching product cards.
+- Suggestions show matching product names and model codes.
+- Press Enter, click the yellow search button, or select a suggestion to focus the exact product.
+- The selected product remains visible with a strong INGCO-yellow border and glow.
+- No “MATCH FOUND” badge or temporary timeout is used.
+- The selection remains until the user edits/clears the search or starts another search.
+- Clearing the search restores all products in that category.
+- Search remains limited to the current category.
 
-This update has 21 products in 7 sets of 3.
-Offer price comes from the Excel "selling price per" column.
-Original price comes from the container-list PDF Dealer Price (including GST).
-Discount and You save are calculated automatically.
-The "Offer price is indicative..." disclaimer has been removed.
-
-Note: Three products did not have an individual catalogue URL in the files I could verify:
-COSLI240999, CPWLI20382, AKISD1208. Their buttons open a WhatsApp enquiry with the model number.
+Install:
+1. Extract this ZIP into the website project root.
+2. Replace js/main.js and css/products.css.
+3. Keep existing js/products.js and images/products unchanged.
+4. Refresh with Ctrl + F5.
