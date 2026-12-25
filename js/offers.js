@@ -71,94 +71,95 @@
       price: 8300, offer: 6499
     },
     {
+      name: "Cordless Pressure Washer",
+      model: "CPWLI20382",
+      img: "images/products/offer-cpwli20382.webp",
+      price: 5070, offer: 4149
+    },
+    {
       name: "Cordless Vacuum Cleaner",
       model: "CVLI201582",
       img: "images/products/offer-cvli201582.webp",
       price: 6800, offer: 5299,
       link: "https://wa.me/p/29600996796179445/918668029882"
     },
-    {
-      name: "Cordless Pressure Washer",
-      model: "CPWLI20382",
-      img: "images/products/offer-cpwli20382.webp",
-      price: 5070, offer: 4199
-    },
-    {
-      name: "13-in-1 Ratchet Screwdriver Set",
-      model: "AKISD1208",
-      img: "images/products/offer-akisd1208.webp",
-      price: 340, offer: 294
-    },
-    {
-      name: "6 Pcs Screwdriver Set",
-      model: "HKSD0628",
-      img: "images/products/offer-hksd0628.webp",
-      price: 415, offer: 359,
-      link: "https://wa.me/p/40451460507835522/918668029882"
-    },
-    {
-      name: "24 Pcs Screwdriver Set",
-      model: "HKSDB0248",
-      img: "images/products/offer-hksdb0248.webp",
-      price: 520, offer: 449,
-      link: "https://wa.me/p/30465010726433296/918668029882"
-    },
-    {
-      name: "37 Pcs Precision Screwdriver Set",
-      model: "HKSDB0378",
-      img: "images/products/offer-hksdb0378.webp",
-      price: 635, offer: 549,
-      link: "https://wa.me/p/40806678962311714/918668029882"
-    },
-    {
-      name: "55 Pcs Screwdriver Bits Set",
-      model: "HKSDB0558",
-      img: "images/products/offer-hksdb0558.webp",
-      price: 1000, offer: 864,
-      link: "https://wa.me/p/29972090845731594/918668029882"
-    },
-    {
-      name: "6 Pcs Ratchet Spanner Set",
-      model: "HKSPAR1062",
-      img: "images/products/offer-hkspar1062.webp",
-      price: 1300, offer: 1123,
-      link: "https://wa.me/p/29537161822620072/918668029882"
-    },
-    {
-      name: "12 Pcs 1/4-inch Socket Set",
-      model: "HKTS14122",
-      img: "images/products/offer-hkts14122.webp",
-      price: 830, offer: 717,
-      link: "https://wa.me/p/29047518298264332/918668029882"
-    },
-    {
-      name: "26 Pcs 1/2-inch Drive Socket Set",
-      model: "HKTS12266",
-      img: "images/products/offer-hkts12266.webp",
-      price: 4580, offer: 3957,
-      link: "https://wa.me/p/29299096276378529/918668029882"
-    },
-    {
-      name: "46 Pcs 1/4-inch Socket Set",
-      model: "HKTS14462",
-      img: "images/products/offer-hkts14462.webp",
-      price: 2100, offer: 1814,
-      link: "https://wa.me/p/41076819205266750/918668029882"
-    },
-    {
-      name: "3 Pcs Multi-Function Pliers Set",
-      model: "HKMPS2831",
-      img: "images/products/offer-hkmps2831.webp",
-      price: 1440, offer: 1244,
-      link: "https://wa.me/p/30661281790128753/918668029882"
-    },
-    {
-      name: "148 Pcs Tools Set",
-      model: "HKTHP41482",
-      img: "images/products/offer-hkthp41482.webp",
-      price: 4100, offer: 3542,
-      link: "https://wa.me/p/29973712092233252/918668029882"
-    }
+
+    // {
+    //   name: "13-in-1 Ratchet Screwdriver Set",
+    //   model: "AKISD1208",
+    //   img: "images/products/offer-akisd1208.webp",
+    //   price: 340, offer: 294
+    // },
+    // {
+    //   name: "6 Pcs Screwdriver Set",
+    //   model: "HKSD0628",
+    //   img: "images/products/offer-hksd0628.webp",
+    //   price: 415, offer: 359,
+    //   link: "https://wa.me/p/40451460507835522/918668029882"
+    // },
+    // {
+    //   name: "24 Pcs Screwdriver Set",
+    //   model: "HKSDB0248",
+    //   img: "images/products/offer-hksdb0248.webp",
+    //   price: 520, offer: 449,
+    //   link: "https://wa.me/p/30465010726433296/918668029882"
+    // },
+    // {
+    //   name: "37 Pcs Precision Screwdriver Set",
+    //   model: "HKSDB0378",
+    //   img: "images/products/offer-hksdb0378.webp",
+    //   price: 635, offer: 549,
+    //   link: "https://wa.me/p/40806678962311714/918668029882"
+    // },
+    // {
+    //   name: "55 Pcs Screwdriver Bits Set",
+    //   model: "HKSDB0558",
+    //   img: "images/products/offer-hksdb0558.webp",
+    //   price: 1000, offer: 864,
+    //   link: "https://wa.me/p/29972090845731594/918668029882"
+    // },
+    // {
+    //   name: "6 Pcs Ratchet Spanner Set",
+    //   model: "HKSPAR1062",
+    //   img: "images/products/offer-hkspar1062.webp",
+    //   price: 1300, offer: 1123,
+    //   link: "https://wa.me/p/29537161822620072/918668029882"
+    // },
+    // {
+    //   name: "12 Pcs 1/4-inch Socket Set",
+    //   model: "HKTS14122",
+    //   img: "images/products/offer-hkts14122.webp",
+    //   price: 830, offer: 717,
+    //   link: "https://wa.me/p/29047518298264332/918668029882"
+    // },
+    // {
+    //   name: "26 Pcs 1/2-inch Drive Socket Set",
+    //   model: "HKTS12266",
+    //   img: "images/products/offer-hkts12266.webp",
+    //   price: 4580, offer: 3957,
+    //   link: "https://wa.me/p/29299096276378529/918668029882"
+    // },
+    // {
+    //   name: "46 Pcs 1/4-inch Socket Set",
+    //   model: "HKTS14462",
+    //   img: "images/products/offer-hkts14462.webp",
+    //   price: 2100, offer: 1814,
+    //   link: "https://wa.me/p/41076819205266750/918668029882"
+    // },
+    // {
+    //   name: "3 Pcs Multi-Function Pliers Set",
+    //   model: "HKMPS2831",
+    //   img: "images/products/offer-hkmps2831.webp",
+    //   price: 1440, offer: 1244,
+    //   link: "https://wa.me/p/30661281790128753/918668029882"
+    // },
+    // {
+    //   name: "148 Pcs Tools Set",
+    //   model: "HKTHP41482",
+    //   img: "images/products/offer-hkthp41482.webp",
+    //   price: 4100, offer: 3542,
+    //   link: "https://wa.me/p/29973712092233252/918668029882"
+    // }
   ];
 
   // Seven daily sets, exactly three products in each set.
