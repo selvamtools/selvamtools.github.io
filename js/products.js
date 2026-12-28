@@ -265,6 +265,15 @@ window.SELVAM_PRODUCTS = {
   ],
   "power": [
     {
+      "name": "Bench Grinder",
+      "model": "BG83502",
+      "img": "images/products/bg83502-bench-grinder.png",
+      "alt": "INGCO BG83502 350W bench grinder, 200mm wheels",
+      "desc": "220–240V~50Hz · 350W · No-load speed 2,950 rpm · Wheel size 200 × 20 × 16 mm · Adjustable work rest · Heavy-duty aluminium base · Includes eye shields and tool storage box",
+      "link": "https://wa.me/p/29469353996078156/918668029882"
+    },
+
+    {
       "name": "Auto Air Compressor",
       "model": "AAC1408",
       "img": "images/products/aac1408.png",
@@ -745,7 +754,7 @@ window.SELVAM_PRODUCTS = {
     {
       "name": "F Clamp with Plastic Handle (50 × 150mm)",
       "model": "HFC020501259",
-      "img": "",
+      "img": "images/products/hfc020501259.png",
       "alt": "INGCO F Clamp with Plastic Handle (50 × 150mm)",
       "link": "https://wa.me/p/30073718535649829/918668029882"
     },
