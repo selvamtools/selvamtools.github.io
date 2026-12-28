@@ -1,17 +1,18 @@
-SELVAM TOOLS — SEARCH BEHAVIOUR UPDATE
+Replace your existing offers.js with the included offers.js.
+No additional offer file is required.
 
-This update changes the search to behave like a product catalogue search:
-- Typing a product name or model code filters the page to matching product cards.
-- Suggestions show matching product names and model codes.
-- Press Enter, click the yellow search button, or select a suggestion to focus the exact product.
-- The selected product remains visible with a strong INGCO-yellow border and glow.
-- No “MATCH FOUND” badge or temporary timeout is used.
-- The selection remains until the user edits/clears the search or starts another search.
-- Clearing the search restores all products in that category.
-- Search remains limited to the current category.
+Preserved: the existing offer rendering, card structure, countdown timer,
+24-hour set rotation, slider arrows, WhatsApp fallback and visual effects.
+Changed: product data and set membership only.
 
-Install:
-1. Extract this ZIP into the website project root.
-2. Replace js/main.js and css/products.css.
-3. Keep existing js/products.js and images/products unchanged.
-4. Refresh with Ctrl + F5.
+21 unique products are arranged into 7 sets of 3.
+Yellow offer price: Excel 'selling price per' values.
+Crossed-out price: dealer price including GST from the INGCO stock-list PDF.
+
+IMAGE NOTE:
+The four existing combo-kit image paths are retained. For the other 17 products,
+the img path is set to images/products/MODEL.png. Check that those exact image
+files exist in your website folder; if their actual filenames differ, change
+only the img value to the correct existing filename.
+Product-specific WhatsApp catalogue URLs were not supplied for the 17 new
+items, so their buttons use the existing general WhatsApp chat fallback.
