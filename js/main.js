@@ -10,6 +10,7 @@
   var cards = [];
   list.forEach(function (p) {
     var card=el("article","product-card");
+    if ((p.model || "").toUpperCase() === "BG83502") card.classList.add("bench-grinder-card");
     card.setAttribute("data-product-name", (p.name || "").toLowerCase());
     card.setAttribute("data-product-model", (p.model || "").toLowerCase());
     var imgBox=el("div","product-img");
@@ -28,6 +29,9 @@
   });
 
   // Category-specific product search with live suggestions and quick-search chips.
+  function updateSearchScrollState(){ document.body.classList.toggle("page-scrolled", window.scrollY > 100); }
+  window.addEventListener("scroll", updateSearchScrollState, { passive: true });
+  updateSearchScrollState();
   var searchWrap=el("section","product-search-wrap");
   var categoryNames = {
     cordless: "Cordless Tools", "cordless-tools": "Cordless Tools",
@@ -68,9 +72,33 @@
     chip.addEventListener("click",function(){search.value=term;runSearch(term);search.focus();});
     quickRow.appendChild(chip);
   });
-  searchWrap.appendChild(searchShell);
-  if(quickTerms.length) searchWrap.appendChild(quickRow);
-  searchWrap.appendChild(suggestions);
+  // Flank the centered search with the two other categories. On scroll, only search remains.
+  var categoryNav=document.querySelector(".category-switcher");
+  var currentCategoryRaw = String(document.body.getAttribute("data-category") || category || "").toLowerCase();
+  var categoryAliases = {
+    "cordless":"cordless", "cordless-tools":"cordless",
+    "power":"power", "power-tools":"power",
+    "hand":"hand", "hand-tools":"hand"
+  };
+  var currentCategory = categoryAliases[currentCategoryRaw] || currentCategoryRaw;
+  var categoryCards=categoryNav ? Array.prototype.slice.call(categoryNav.querySelectorAll(".category-switch-card")).filter(function(card){
+    var cardCategory = String(card.getAttribute("data-category-link") || "").toLowerCase();
+    return cardCategory !== currentCategory;
+  }) : [];
+  var categoryLayout=el("div","category-search-layout");
+  var leftCategory=el("div","category-search-side category-search-left");
+  var centerSearch=el("div","category-search-center");
+  var rightCategory=el("div","category-search-side category-search-right");
+  if(categoryCards[0]) leftCategory.appendChild(categoryCards[0]);
+  if(categoryCards[1]) rightCategory.appendChild(categoryCards[1]);
+  if(categoryNav) categoryNav.remove();
+  centerSearch.appendChild(searchShell);
+  if(quickTerms.length) centerSearch.appendChild(quickRow);
+  centerSearch.appendChild(suggestions);
+  categoryLayout.appendChild(leftCategory);
+  categoryLayout.appendChild(centerSearch);
+  categoryLayout.appendChild(rightCategory);
+  searchWrap.appendChild(categoryLayout);
 
   var count=el("p","product-count",list.length+" Products Available");
   grid.parentNode.insertBefore(searchWrap,grid);
